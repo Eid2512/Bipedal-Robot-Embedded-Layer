@@ -1,0 +1,7 @@
+../Core/Src/board2_comm.c:36:6:LegComm_Init	16	static
+../Core/Src/board2_comm.c:52:9:LegComm_CommandAvailable	4	static
+../Core/Src/board2_comm.c:58:6:LegComm_GetCommand	16	static
+../Core/Src/board2_comm.c:69:19:LegComm_SendFeedback	32	static
+../Core/Src/board2_comm.c:107:6:LegComm_RxCallback	16	static
+../Core/Src/board2_comm.c:140:6:LegComm_TxCallback	16	static
+../Core/Src/board2_comm.c:148:6:LegComm_ErrorCallback	24	static

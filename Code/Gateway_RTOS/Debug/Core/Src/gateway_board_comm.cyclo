@@ -1,0 +1,8 @@
+../Core/Src/gateway_board_comm.c:39:22:GetLeg	2
+../Core/Src/gateway_board_comm.c:48:6:BoardComm_Init	1
+../Core/Src/gateway_board_comm.c:73:19:BoardComm_SendCommand	4
+../Core/Src/gateway_board_comm.c:117:9:BoardComm_FeedbackAvailable	1
+../Core/Src/gateway_board_comm.c:124:6:BoardComm_GetFeedback	1
+../Core/Src/gateway_board_comm.c:138:6:BoardComm_RxCallback	7
+../Core/Src/gateway_board_comm.c:180:6:BoardComm_TxCallback	3
+../Core/Src/gateway_board_comm.c:191:6:BoardComm_ErrorCallback	4

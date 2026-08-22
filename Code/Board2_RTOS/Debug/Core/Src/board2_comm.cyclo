@@ -1,0 +1,7 @@
+../Core/Src/board2_comm.c:36:6:LegComm_Init	1
+../Core/Src/board2_comm.c:52:9:LegComm_CommandAvailable	1
+../Core/Src/board2_comm.c:58:6:LegComm_GetCommand	1
+../Core/Src/board2_comm.c:69:19:LegComm_SendFeedback	3
+../Core/Src/board2_comm.c:107:6:LegComm_RxCallback	6
+../Core/Src/board2_comm.c:140:6:LegComm_TxCallback	2
+../Core/Src/board2_comm.c:148:6:LegComm_ErrorCallback	2

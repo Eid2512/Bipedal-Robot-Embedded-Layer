@@ -1,0 +1,7 @@
+../Core/Src/gateway_jetson_comm.c:40:6:GatewayComm_Init	1
+../Core/Src/gateway_jetson_comm.c:57:19:GatewayComm_SendFeedback	3
+../Core/Src/gateway_jetson_comm.c:98:9:GatewayComm_CommandAvailable	1
+../Core/Src/gateway_jetson_comm.c:103:6:GatewayComm_GetCommand	2
+../Core/Src/gateway_jetson_comm.c:118:6:GatewayComm_RxCallback	12
+../Core/Src/gateway_jetson_comm.c:188:6:GatewayComm_TxCallback	2
+../Core/Src/gateway_jetson_comm.c:196:6:GatewayComm_ErrorCallback	2

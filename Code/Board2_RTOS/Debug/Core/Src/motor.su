@@ -1,0 +1,12 @@
+../Core/Src/motor.c:10:10:MOTOR_CalculateCRC16	24	static
+../Core/Src/motor.c:21:6:MOTOR_Init	24	static
+../Core/Src/motor.c:35:19:MOTOR_SendCommand	32	static
+../Core/Src/motor.c:85:6:MOTOR_TxCpltHandler	16	static
+../Core/Src/motor.c:95:6:MOTOR_RxCpltHandler	24	static
+../Core/Src/motor.c:228:6:MOTOR_Recovery	24	static
+../Core/Src/motor.c:250:19:MOTOR_SetAbsPosition	40	static
+../Core/Src/motor.c:282:19:MOTOR_SetIncPosition	32	static
+../Core/Src/motor.c:307:19:MOTOR_Stop	16	static
+../Core/Src/motor.c:314:19:MOTOR_SetTorque	24	static
+../Core/Src/motor.c:339:19:MOTOR_SetSpeed	24	static
+../Core/Src/motor.c:362:19:MOTOR_Calibrate_Offset	16	static

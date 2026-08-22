@@ -1,0 +1,12 @@
+../Core/Src/motor.c:10:10:MOTOR_CalculateCRC16	4
+../Core/Src/motor.c:21:6:MOTOR_Init	1
+../Core/Src/motor.c:35:19:MOTOR_SendCommand	5
+../Core/Src/motor.c:85:6:MOTOR_TxCpltHandler	1
+../Core/Src/motor.c:95:6:MOTOR_RxCpltHandler	4
+../Core/Src/motor.c:228:6:MOTOR_Recovery	3
+../Core/Src/motor.c:250:19:MOTOR_SetAbsPosition	4
+../Core/Src/motor.c:282:19:MOTOR_SetIncPosition	3
+../Core/Src/motor.c:307:19:MOTOR_Stop	2
+../Core/Src/motor.c:314:19:MOTOR_SetTorque	3
+../Core/Src/motor.c:339:19:MOTOR_SetSpeed	3
+../Core/Src/motor.c:362:19:MOTOR_Calibrate_Offset	3

@@ -1,0 +1,5 @@
+../Core/Src/freertos.c:64:13:configureTimerForRunTimeStats	4	static
+../Core/Src/freertos.c:69:22:getRunTimeCounterValue	4	static
+../Core/Src/freertos.c:76:6:vApplicationIdleHook	4	static
+../Core/Src/freertos.c:91:6:vApplicationStackOverflowHook	16	static
+../Core/Src/freertos.c:100:6:vApplicationMallocFailedHook	4	static

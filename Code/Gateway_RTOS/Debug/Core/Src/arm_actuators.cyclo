@@ -1,0 +1,9 @@
+../Core/Src/arm_actuators.c:22:19:Servo_Init	5
+../Core/Src/arm_actuators.c:65:6:Servo_Set_Angle	7
+../Core/Src/arm_actuators.c:85:7:Servo_Get_Angle	2
+../Core/Src/arm_actuators.c:97:19:Gripper_Init	4
+../Core/Src/arm_actuators.c:133:6:Gripper_Open	3
+../Core/Src/arm_actuators.c:147:6:Gripper_Close	3
+../Core/Src/arm_actuators.c:161:6:Gripper_Stop	5
+../Core/Src/arm_actuators.c:174:6:Gripper_Set_Forward	4
+../Core/Src/arm_actuators.c:180:6:Gripper_Set_Reverse	4

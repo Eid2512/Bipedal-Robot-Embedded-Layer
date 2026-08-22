@@ -1,0 +1,9 @@
+../Core/Src/arm_actuators.c:22:19:Servo_Init	16	static
+../Core/Src/arm_actuators.c:65:6:Servo_Set_Angle	24	static
+../Core/Src/arm_actuators.c:85:7:Servo_Get_Angle	16	static
+../Core/Src/arm_actuators.c:97:19:Gripper_Init	16	static
+../Core/Src/arm_actuators.c:133:6:Gripper_Open	16	static
+../Core/Src/arm_actuators.c:147:6:Gripper_Close	16	static
+../Core/Src/arm_actuators.c:161:6:Gripper_Stop	16	static
+../Core/Src/arm_actuators.c:174:6:Gripper_Set_Forward	16	static
+../Core/Src/arm_actuators.c:180:6:Gripper_Set_Reverse	16	static
