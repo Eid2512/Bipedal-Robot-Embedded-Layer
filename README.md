@@ -23,7 +23,7 @@ The system consists of:
 
 ## Embedded Architecture
 
-The Jetson Nano executes high-level functions such as gait generation, trajectory planning, balance estimation, and system-level coordination.
+The Jetson Nano represents the high-level computing layer, while the scope of this repository focuses on the STM32-based embedded control layer
 
 Time-critical functions are delegated to STM32 controllers running FreeRTOS.
 
@@ -115,6 +115,24 @@ The implementation uses:
 - PWM
 - Timers
 - GPIO
+
+## My Contribution
+
+My work focused on the embedded layer of the humanoid robot, including:
+
+- Distributed STM32 control architecture
+- FreeRTOS-based firmware
+- Actuator control and sensor acquisition
+- Inter-controller UART communication
+- Embedded communication protocol
+- Firmware debugging and hardware/software integration
+- System-level integration with the higher-level computing platform
+
+## Debugging and Validation
+
+Firmware debugging was performed using ST-LINK over SWD/JTAG, including runtime inspection and step-by-step debugging of the STM32 firmware.
+
+Hardware-level faults and electrical connections were diagnosed using a digital multimeter during system integration.
 
 ## Repository Structure
 
