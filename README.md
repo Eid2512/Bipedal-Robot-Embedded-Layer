@@ -1,4 +1,4 @@
-# Humanoid Robot Embedded System
+# Bipedal Humanoid Robot – Embedded Control System
 
 Embedded control architecture for a bipedal humanoid robot developed as part of a graduation project in Mechatronics Engineering.
 
